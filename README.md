@@ -1,16 +1,34 @@
-## Hi there 👋
+# ✨Prazer, Maisa!
 
-<!--
-**MaisaS21/MaisaS21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou estudante de **Análise e Desenvolvimento de Sistemas**. 
+Gosto de aprender na prática e compartilhar o que vou descobrindo.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Sobre mim
+
+- 🎓 **Técnico em ADS** (em andamento)
+- 🐍 Atualmente foco principal em  **Python** e **Programação Orientada a Objetos**
+- 🖥️ Aprendendo Git e GitHub com **GitHub Desktop**
+- 📚 Sempre busco formas de tornar o aprendizado mais simples e objetivo
+- 💡 **Errar faz parte e projetos reais são professores**
+
+---
+
+## 📂 Projetos que fiz até agora
+
+Sistema completo com cadastro, empréstimo, devolução com multa, gráfico, relatórios e exportação (Excel/PDF). Foi meu primeiro projeto concreto fora os exercícios. 
+-> [📚 Sistema de Biblioteca](https://github.com/MaisaS21/Sistema_Biblioteca) 
+
+> Aos poucos vou adicionando novos projetos por aqui ✨
+
+---
+
+## Tecnologias que estou usando
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
+---
+⭐ *Este perfil está em construção, assim como meu aprendizado.*

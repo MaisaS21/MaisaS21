@@ -17,12 +17,16 @@ Gosto de aprender na prática e compartilhar o que vou descobrindo.
 
 ## 📂 Projetos que fiz até agora
 
-Sistema completo com cadastro, empréstimo, devolução com multa, gráfico, relatórios e exportação (Excel/PDF). Foi meu primeiro projeto concreto fora os exercícios. 
--> [📚 Sistema de Biblioteca](https://github.com/MaisaS21/Sistema_Biblioteca) 
+
+| Projeto | Descrição | Tecnologias |
+|---------|-----------|-------------|
+| [📚 Sistema de Biblioteca](https://github.com/MaisaS21/Sistema_Biblioteca) | Sistema de biblioteca com gráficos, relatórios e exportação | Python |
+| [🧩 Sistema de Biblioteca com POO](https://github.com/MaisaS21/Sistema_Biblioteca_com_POO) | Versão orientada a objetos do sistema de biblioteca | Python, POO |
+| [🎓 Sistema de Gestão Escolar](https://github.com/MaisaS21/Meu_Portifolio_de_Estudos/tree/main/SQL_estudos) | Sistema de cadastro de alunos e cursos com SQL | Python, SQLite, POO |
 
 > Aos poucos vou adicionando novos projetos por aqui ✨
-
 ---
+
 
 ## Tecnologias que estou usando
 
@@ -31,4 +35,13 @@ Sistema completo com cadastro, empréstimo, devolução com multa, gráfico, rel
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
 ---
-⭐ *Este perfil está em construção, assim como meu aprendizado.*
+
+### 📬 Onde me encontrar:   (são badges com links, clique)
+- [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=blue)](https://www.linkedin.com/in/maisa-silva-a503a0320)
+
+- [![Gmail](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/MaisaS21)
+
+- [![Gmail](https://img.shields.io/badge/Gmail-EA4335?logo=gmail&logoColor=white)](maysacarolline28@gmail.com)
+
+<br>
+⭐ *Este perfil está em construção*

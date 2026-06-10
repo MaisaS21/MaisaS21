@@ -8,7 +8,7 @@ Gosto de aprender na prática e compartilhar o que vou descobrindo.
 ## Sobre mim
 
 - 🎓 **Técnico em ADS** (em andamento)
-- 🐍 Atualmente foco principal em  **Python** e **Programação Orientada a Objetos**
+- 🐍 Atualmente foco principal integração de **Python** e **Programação Orientada a Objetos** com **SQL**
 - 🖥️ Aprendendo Git e GitHub com **GitHub Desktop**
 - 📚 Sempre busco formas de tornar o aprendizado mais simples e objetivo
 - 💡 **Errar faz parte e projetos reais são professores**

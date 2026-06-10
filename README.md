@@ -34,6 +34,8 @@ Gosto de aprender na prática e compartilhar o que vou descobrindo.
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?logo=sql&logoColor=white)
+![SQL Tools](https://img.shields.io/badge/SQL_Tools-007ACC?logo=visualstudiocode&logoColor=white)
 ---
 
 ### 📬 Onde me encontrar:   (são badges com links, clique)
